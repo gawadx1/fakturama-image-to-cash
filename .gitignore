@@ -1,0 +1,41 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime & Execution Artifacts
+out/
+backups/
+out/gui-geometry*.json
+
+# Large / Generated Files
+*.jar
+*.avi
+*.log
+
+# Fixtures
+fixtures/workspace_pristine.zip
+
+# Recordings
+docs/recording/*.mp4
+!docs/recording/*-short.mp4
+
+# IDE / OS Generated Files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Microsoft Office Temporary Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
