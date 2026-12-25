@@ -11,9 +11,11 @@
 <img src="https://img.shields.io/badge/OCR-EasyOCR-16794B?style=flat-square" alt="OCR: EasyOCR">
 <img src="https://img.shields.io/badge/LLM-Groq%20gpt--oss--120b-16794B?style=flat-square" alt="LLM: Groq openai/gpt-oss-120b">
 <img src="https://img.shields.io/badge/pytest-155%20passing-17864A?style=flat-square" alt="155 tests passing">
+<a href="https://youtu.be/7Hwq5ufugf8"><img src="https://img.shields.io/badge/Demo-Watch%20on%20YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Demo on YouTube"></a>
 </p>
 
 <p>
+<a href="https://youtu.be/7Hwq5ufugf8">Demo</a> &middot;
 <a href="#project-overview">Overview</a> &middot;
 <a href="#deliverables">Deliverables</a> &middot;
 <a href="#system-architecture">Architecture</a> &middot;
@@ -85,6 +87,7 @@
 | **User Guide (`.docx`)** | Prerequisites, setup, disposable `-data` workspace safety, CLI/GUI usage, screenshots, and troubleshooting | [`docs/User_Guide.docx`](docs/User_Guide.docx) |
 | **Docs Submission README** | Documentation-folder overview and index | [`docs/README.md`](docs/README.md) |
 | **Diagrams &amp; Screenshots** | SVG/PNG architecture/workflow diagrams and 12 genuine local Windows captures | [`docs/diagrams/`](docs/diagrams/) &middot; [`docs/screenshots/`](docs/screenshots/) |
+| **Demo Video** | Recorded live execution demo (raw captures in [`docs/recording/`](docs/recording/)) | [Watch on YouTube](https://youtu.be/7Hwq5ufugf8) |
 
 <details>
 <summary><b>Supporting Markdown Documentation under <code>docs/</code></b></summary>
@@ -354,6 +357,8 @@ flowchart LR
 Because SWT widgets can display values that were never committed, [`src/f2c/verify/db.py`](src/f2c/verify/db.py) parses Fakturama&rsquo;s embedded **HSQLDB 2.7.4** files (`Database.script` + uncheckpointed `Database.log`) read-only with zero JDBC drivers or exclusive locks, asserting active non-deleted rows across `FKT_DOCUMENT`, `FKT_CONTACT`, `FKT_PRODUCT`, `FKT_VAT`, `FKT_PAYMENT`, and `FKT_DOCUMENTITEM`.
 
 ### Real Windows Execution Evidence (`run-20261224-210120`)
+
+**Demo Video:** [Watch the demo on YouTube](https://youtu.be/7Hwq5ufugf8)
 
 All captures below are unedited screenshots from Windows 11 executing inside an isolated disposable workspace.
 
